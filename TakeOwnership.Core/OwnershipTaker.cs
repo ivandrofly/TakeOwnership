@@ -58,7 +58,7 @@ namespace TakeOwnership
                     {
                         Debug.WriteLine(uae.Message);
 #if !DEBUG
-                        throw uae;  
+                        throw;
 #endif
                     }
                 }
@@ -91,7 +91,7 @@ namespace TakeOwnership
                         // notify the debug listener
                         Debug.WriteLine(uae.Message);
 #if !DEBUG
-                        throw uae;
+                        throw;
 #endif
                     }
                 }
